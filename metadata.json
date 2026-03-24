@@ -1,0 +1,7 @@
+{
+  "name": "Stratos - Marketing Growth Architect Portfolio",
+  "description": "A high-conversion, premium personal portfolio for growth marketers and strategists featuring GSAP animations and a performance-driven UI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
